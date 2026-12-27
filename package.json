@@ -1,0 +1,9 @@
+{
+  "name": "api-arcade",
+  "private": true,
+  "description": "Learn HTTP by running a ramen shop with a request simulator and a local Python lab.",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1"
+  }
+}
